@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formaletas — Catálogo</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="../app.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left"><a href="../index.html" class="brand">Formaletas</a></div>
+    <nav class="nav-center">
+      <a href="../index.html">Inicio</a>
+      <a href="catalogo.html" class="active">Formaletas</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="carrito.html">Carrito</a>
+    </nav>
+    <div class="nav-right"><button id="rightIcon" class="icon-btn" title="Icono">☰</button></div>
+  </header>
+
+  <main class="container">
+    <header class="subnav">
+      <h1>Catálogo de formaletas</h1>
+      <div class="tools">
+        <select id="categoryFilter">
+          <option value="all">Todas las categorías</option>
+        </select>
+        <input id="searchInput" type="search" placeholder="Buscar...">
+      </div>
+    </header>
+    <section id="productsGrid" class="grid"></section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Formaletas</footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-content">
+      <h3 id="modalTitle"></h3>
+      <p id="modalStock"></p>
+      <input type="number" id="modalQty" min="1" value="1">
+      <div style="display:flex;gap:10px;justify-content:flex-end">
+        <button id="modalAdd" class="btn primary">Agregar</button>
+        <button id="modalClose" class="btn">Cerrar</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+</body>
+</html>

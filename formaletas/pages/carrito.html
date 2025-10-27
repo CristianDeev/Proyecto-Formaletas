@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formaletas — Carrito</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" defer></script>
+  <script src="../app.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left"><a href="../index.html" class="brand">Formaletas</a></div>
+    <nav class="nav-center">
+      <a href="../index.html">Inicio</a>
+      <a href="catalogo.html">Formaletas</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="carrito.html" class="active">Carrito</a>
+    </nav>
+    <div class="nav-right"><button id="rightIcon" class="icon-btn" title="Icono">☰</button></div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Resumen de Alquiler</h1>
+      <div id="cartItems" class="cart-list"></div>
+      <div id="cartSummary" class="cart-summary"></div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Formaletas</footer>
+
+  <div id="suggestModal" class="modal" hidden>
+    <div class="modal-content suggest">
+      <div class="suggest__header"><h3>Sugerencias para tu proyecto</h3></div>
+      <div id="suggestContent" class="suggest__body"></div>
+      <div class="suggest__footer">
+        <button id="suggestPdf" class="btn">Descargar PDF</button>
+        <button id="suggestClose" class="btn">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+</body>
+</
